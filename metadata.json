@@ -1,0 +1,5 @@
+{
+  "name": "ChordAI - Instant Music Analysis",
+  "description": "Upload audio or paste a YouTube link to instantly get chords, key, tempo, and capo suggestions using AI.",
+  "requestFramePermissions": []
+}
